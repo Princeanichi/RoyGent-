@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - RoyalAgent</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/auth.js"></script>
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+
+  <!-- Header -->
+  <header class="bg-gray-800 p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">RoyalAgent Dashboard</h1>
+    <button onclick="signOut()" class="bg-red-500 hover:bg-red-600 px-3 py-1 rounded">Sign Out</button>
+  </header>
+
+  <!-- Main Content -->
+  <main class="p-4">
+    <div class="flex justify-between items-center mb-4">
+      <h2 class="text-lg font-semibold">Your Agents</h2>
+      <a href="create-agent.html" class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded">+ Create Agent</a>
+    </div>
+
+    <!-- Agent List -->
+    <div id="agentsList" class="space-y-3">
+      <!-- Agents will be loaded dynamically here -->
+    </div>
+  </main>
+
+</body>
+</html>

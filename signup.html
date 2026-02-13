@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - RoyalAgent</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+</head>
+<body class="bg-gray-900 text-white h-screen flex items-center justify-center px-4">
+
+  <div class="w-full max-w-md bg-gray-800 p-6 rounded-lg shadow-md">
+    <h2 class="text-2xl font-bold mb-6 text-center">Sign Up for RoyalAgent</h2>
+
+    <!-- Google Sign Up -->
+    <button onclick="loginWithGoogle()" class="w-full bg-red-500 hover:bg-red-600 py-3 rounded mb-4">
+      Sign Up with Google
+    </button>
+
+    <div class="text-center text-gray-400 mb-4">OR</div>
+
+    <!-- Normal Signup -->
+    <input id="name" type="text" placeholder="Full Name" class="w-full mb-3 p-3 rounded bg-gray-700">
+    <input id="email" type="email" placeholder="Email" class="w-full mb-3 p-3 rounded bg-gray-700">
+    <input id="password" type="password" placeholder="Password" class="w-full mb-3 p-3 rounded bg-gray-700">
+    <input id="phone" type="tel" placeholder="Phone (optional)" class="w-full mb-3 p-3 rounded bg-gray-700">
+
+    <button onclick="signUp()" class="w-full bg-blue-500 hover:bg-blue-600 py-3 rounded">Sign Up</button>
+
+    <p class="mt-4 text-center text-gray-400">
+      Already have an account? 
+      <a href="login.html" class="text-blue-400 hover:underline">Login</a>
+    </p>
+  </div>
+
+</body>
+</html>
